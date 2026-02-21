@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- nav bar -->
+    <header>
+        <div class="all">
+            <div class="navbar">
+                <div id="imgText">
+                    <span id="logo">💪</span>
+                    <h2>FitTrack Pro</h2>
+                </div>
+                <div id="Emoji">
+                    <p id="em1">🔥 <span id="HNum">0</span> Day Streak</p>
+                    <button id="em2">😊</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+     <footer>
+        <div class="content container">
+            <!-- left big content -->
+            <div class="leftcontent">
+                <!-- calculation -->
+                <div class="calculation ">
+                    <div class="box">
+                        <p >Total Workout</p>
+                        <h1 id="total-workout">0</h1>
+                        <h3>↗ Keep Going</h3>
+                    </div>
+                    
+                    <div class="box">
+                        <p>Calories Burned</p>
+                        <h1 id="calories">0</h1>
+                        <h3>↗ Great Progress</h3>
+                    </div>
+                    <div class="box">
+                        <p>Active Minutes</p>
+                        <h1 id="minutes">0</h1>
+                        <h3>↗ Amazing!</h3>
+                    </div>
+                </div>
+
+                <!-- poster -->
+                <div class="poster">
+                    <h1>Ready to crush your Goals?</h1>
+                    <p>Track your progress and stay motivated with every workout!</p>
+                    <button>Get Motivated</button>
+                </div>
+
+                <!-- card -->
+                <div class="cards">
+                    <h1 id="title">Today's Workouts</h1>
+                    <div class="Ccard">
+                        <div class="cccards" data-id="1" data-time="15" data-cal="85">
+                            <button id="btn">STRENGTH</button>
+                            <h1>Push-Up Challenge</h1>
+                            <p id="etext">Build upper body strength with progressive push-up variations</p>
+                            <hr>
+                            <div class="others">
+                                <p>⏱️ <span class="min" id="Pmin">15</span> mins • </p>
+                                <p>🔥 85 cal</p>
+                                <button class="add-to-header"><span class="repB" id="pushUp">0</span> -rep</button>
+                            </div>
+                        </div>
+                        <div class="cccards" data-id="2" data-time="20" data-cal="220">
+                            <button id="btn">CARDIO</button>
+                            <h1>High-Intensity Sprints</h1>
+                            <p id="etext">Boost your metabolism with intense interval sprints</p>
+                            <hr>
+                            <div class="others" data-id="1" data-time="15" data-cal="85">
+                                <p>⏱️ <span class="min" id="Imin">20</span> mins • </p>
+                                <p>🔥 220 cal</p>
+                                <button class="add-to-header"><span class="repB" id="sprints">0</span> -rep</button>
+                            </div>
+                        </div>
+                        <div class="cccards" data-id="3" data-time="12" data-cal="65">
+                            <button id="btn">CORE</button>
+                            <h1>Abs Destroyer</h1>
+                            <p id="etext">Target your core with planks,crunches, and leg raises</p>
+                            <hr>
+                            <div class="others">
+                                <p>⏱️ 12 mins • </p>
+                                <p>🔥 65 cal</p>
+                                <button class="add-to-header"><span class="repB" >0</span> -rep</button>
+                            </div>
+                        </div>
+                        <div class="cccards" data-id="4" data-time="30" data-cal="120">
+                            <button id="btn">FLEXIBILITY</button>
+                            <h1>Yoga Flow Session</h1>
+                            <p id="etext">Improve flexibility and reduce stress with mindful movements</p>
+                            <hr>
+                            <div class="others">
+                                <p>⏱️ 30 mins • </p>
+                                <p>🔥 120 cal</p>
+                                <button class="add-to-header"><span class="repB" id="yoga">0</span> -rep</button>
+                            </div>
+                        </div>
+                        <div class="cccards" data-id="5" data-time="25" data-cal="180">
+                            <button id="btn">STRENGTH</button>
+                            <h1>LEG DAY FOREVER</h1>
+                            <p id="etext">Squat, lunge, and jump your way to stronger legs</p>
+                            <hr>
+                            <div class="others">
+                                <p>⏱️ 25 mins • </p>
+                                <p>🔥 180 cal</p>
+                                <button class="add-to-header"><span class="repB" id="leg">0</span> -rep</button>
+                            </div>
+                        </div>
+                        <div class="cccards" data-id="6" data-time="10" data-cal="140">
+                            <button id="btn">CARDIO</button>
+                            <h1>JUMP ROPE BLITZ</h1>
+                            <p id="etext">Quick and effective cardio to get your heart pumping</p>
+                            <hr>
+                            <div class="others">
+                                <p>⏱️ 10 mins • </p>
+                                <p>🔥 140 cal</p>
+                                <button class="add-to-header"><span class="repB">0</span> -rep</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+            <!-- right small content -->
+            <div class="rightcontent">
+                <div class="aside">
+                    <div class="posterR">
+                        <p>Total reps completed</p>
+                        <h1 id="rep">0</h1>
+                    </div>
+                    <div class="activityFeed">
+                        <h1>📊 Activity Feed</h1>
+                        <div class="activityFeedText" id="updated">
+                            <!-- <div class="Rtext">
+                                <h2>✅ Completed Push-Up Challenge - 25 reps</h2>
+                                <p>2 hours ago</p>
+                            </div>
+                            <div class="Rtext">
+                                <h2>🔥 Streak increased to 7 days! Keep it up!</h2>
+                                <p>5 hours ago</p>
+                            </div>
+                            <div class="Rtext">
+                                <h2>✅ Completed High-Intensity Sprints - 15</h2>
+                                <p>Yesterday</p>
+                            </div>
+                            <div class="Rtext">
+                                <h2>💪 You are stronger than you think!</h2>
+                                <p>Yesterday</p>
+                            </div>
+                            <div class="Rtext">
+                                <h2>✅ Completed Yoga Flow Session - 30</h2>
+                                <p>2 days ago</p>
+                            </div>-->
+
+
+
+                            
+                            <div class="Rtext">
+                                <h2>🎉 Welcome to FitTrack Pro! Start your fitness journey!</h2>
+                                <p>1 week ago</p>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>    
+<script src="script.js"></script>
+</body>
+</html>
